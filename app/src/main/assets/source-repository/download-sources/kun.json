@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-10-30",
+  "note": "内置规则包：鲲 Galgame",
+  "rules": [
+    {
+      "id": "kun",
+      "name": "鲲 Galgame",
+      "version": 2,
+      "enabled": true,
+      "type": "kun_api",
+      "sourceUrl": "https://www.kungal.com",
+      "searchUrlTemplate": "https://www.kungal.com/api/v1/search/works?q={query}&limit=5&include_nsfw=false",
+      "timeoutMillis": 30000,
+      "cacheTtlSeconds": 600,
+      "maxResults": 3,
+      "access": "cloud_share",
+      "contentRating": "sfw",
+      "capabilities": [
+        "download"
+      ],
+      "sourceKind": "resource_site",
+      "multiWork": true,
+      "verification": "verified",
+      "verificationNote": "2026-10-30 实测公开 API：search/works、works/{id}/resources、POST galgame-resources/{id}/downloads 均可匿名访问；混合平台资源不按 Windows 过滤。",
+      "note": "公开 API 搜索作品、读取资源帖并匿名换取网盘分享链接与提取码；网盘入口交给云析，直链仅接受确认的 APK 文件。"
+    }
+  ]
+}

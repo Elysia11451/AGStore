@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-10-30",
+  "note": "内置规则包：Google Play 官方商店（实验）",
+  "rules": [
+    {
+      "id": "official-play-stub",
+      "name": "Google Play 官方商店（实验）",
+      "version": 2,
+      "enabled": false,
+      "type": "official_store",
+      "sourceUrl": "https://play.google.com",
+      "searchUrlTemplate": "https://play.google.com/store/search?q={query}&c=apps",
+      "selectors": {
+        "result": "a.Si6A0c",
+        "title": "a.Si6A0c",
+        "url": "@href",
+        "cover": "img@src"
+      },
+      "access": "official_store",
+      "timeoutMillis": 20000,
+      "cacheTtlSeconds": 1800,
+      "maxResults": 5,
+      "capabilities": [
+        "metadata"
+      ],
+      "multiWork": true,
+      "verification": "suspended",
+      "verificationNote": "动态 HTML 无稳定搜索 API；默认关闭。",
+      "note": "实验规则。Google Play 搜索页是大型动态 HTML，当前未作为默认启用来源。"
+    }
+  ]
+}

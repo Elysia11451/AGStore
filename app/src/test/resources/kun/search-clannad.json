@@ -1,0 +1,69 @@
+{
+  "object": "list",
+  "items": [
+    {
+      "object": "work",
+      "id": "86",
+      "display_name": "クラナド",
+      "latin": null,
+      "localized": {
+        "en": {
+          "value": "CLANNAD",
+          "is_machine": false
+        },
+        "ja": {
+          "value": "クラナド",
+          "is_machine": false
+        },
+        "zh-Hans": {
+          "value": "CLANNAD | 克兰纳德",
+          "is_machine": false
+        }
+      },
+      "cover": {
+        "url": "https://example.invalid/cover/86.webp",
+        "hash": "",
+        "width": 720,
+        "height": 1080,
+        "thumbhash": "",
+        "sexual": "safe"
+      },
+      "cover_sfw": null,
+      "is_nsfw": false,
+      "release_date": "2004-04-28",
+      "release_date_precision": "day",
+      "maker": {
+        "object": "company",
+        "id": "0",
+        "display_name": "Example Studio",
+        "latin": null,
+        "localized": {}
+      },
+      "resource_platforms": [
+        "win",
+        "and"
+      ],
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "aliases": [
+        "CLANNAD",
+        "CLANNAD | 克兰纳德",
+        "团子大家族",
+        "小镇家族"
+      ],
+      "links": [
+        {
+          "site": "vndb",
+          "url": "https://vndb.org/v4",
+          "is_identity": true,
+          "page_id": "v4"
+        }
+      ],
+      "intros": []
+    }
+  ],
+  "total": 1,
+  "total_relation": "eq",
+  "facets": {}
+}

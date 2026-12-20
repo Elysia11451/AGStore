@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-10-30",
+  "note": "内置规则包：LetMoe 公开接口",
+  "rules": [
+    {
+      "id": "letmoe",
+      "name": "LetMoe 公开接口",
+      "version": 2,
+      "enabled": true,
+      "type": "public_json",
+      "sourceUrl": "https://www.letmoe.com",
+      "searchUrlTemplate": "https://www.letmoe.com/api/v1/search?q={query}&type=game",
+      "searchMethod": "GET",
+      "resultPath": "data.items",
+      "fields": {
+        "title": "name",
+        "externalId": "work_id",
+        "author": "company",
+        "cover": "cover_hash"
+      },
+      "coverUrlTemplate": "https://image.letmoe.iloveren.link/{hash:0:2}/{hash:2:2}/{value}.webp",
+      "access": "cloud_share",
+      "timeoutMillis": 15000,
+      "cacheTtlSeconds": 600,
+      "maxResults": 3,
+      "enrichment": "letmoe",
+      "capabilities": [
+        "download"
+      ],
+      "sourceKind": "resource_site",
+      "multiWork": true,
+      "verification": "verified",
+      "verificationNote": "2026-10-29 匿名实测搜索/资源/reveal 接口；网盘与直链分开标注。",
+      "note": "公开 JSON：搜索、作品资源、reveal 接口均可匿名读取。网盘入口交给云析；直链仅在 URL 确认为 .apk 时进入下载器。"
+    }
+  ]
+}

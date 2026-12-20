@@ -1,0 +1,9 @@
+{
+  "object": "galgame_resource_download",
+  "download_urls": [
+    "https://example.invalid/resource/30733"
+  ],
+  "expired_download_urls": [],
+  "extraction_code": "",
+  "archive_password": ""
+}

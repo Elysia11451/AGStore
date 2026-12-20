@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-20",
+  "note": "内置规则包：NextMoe 未萌资料",
+  "rules": [
+    {
+      "id": "nextmoe",
+      "name": "NextMoe 未萌资料",
+      "version": 1,
+      "enabled": true,
+      "type": "nextmoe_api",
+      "sourceUrl": "https://www.nextmoe.com",
+      "searchUrlTemplate": "https://api.nextmoe.dev/v2/catalog/works?q={query}&limit=6&nsfw=false&include=covers,companies,intros,ratings,tags,refs",
+      "searchMethod": "GET",
+      "access": "source_page",
+      "timeoutMillis": 15000,
+      "cacheTtlSeconds": 3600,
+      "maxResults": 6,
+      "capabilities": [
+        "metadata"
+      ],
+      "multiWork": true,
+      "verification": "verified",
+      "verificationNote": "2026-12-20 匿名实测：/v2/catalog/works?q=CLANNAD&include=covers,companies,intros,ratings,tags,refs 返回作品、封面、会社、简介与 refs；匿名额度约 30 次/分、1000 次/日。",
+      "note": "六源对齐资料（VNDB / Bangumi / 批评空间 / DLsite / ci-en / Getchu）。只提供作品资料与来源页，不提供 APK。"
+    }
+  ]
+}

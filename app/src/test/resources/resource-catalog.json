@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "provider": "鲲 Galgame / LetMoe 公开页面样本",
+  "providerId": "kun-letmoe-public",
+  "capturedAtMillis": 1793115420000,
+  "note": "脱敏后的公开页面元数据样例：网盘分享地址、下载地址和仓库地址均为示例值；不包含实时凭据、提取码或可用资源链接。",
+  "resources": [
+    {
+      "id": "letmoe-8619",
+      "workId": "summer-pockets",
+      "provider": "鲲 Galgame / LetMoe 公开页面",
+      "providerId": "letmoe",
+      "pageTitle": "夏日口袋 Windows/Android 简体中文游戏本体资源",
+      "pageUrl": "https://example.invalid/resource/8619",
+      "languages": [
+        "zh-cn"
+      ],
+      "platforms": [
+        "win",
+        "and"
+      ],
+      "versionLabel": null,
+      "access": "cloud_share",
+      "downloadUrl": null,
+      "shareUrl": null,
+      "shareCode": null,
+      "shareHosts": [
+        "百度网盘",
+        "夸克网盘"
+      ],
+      "fileName": null,
+      "fileSizeBytes": 10350871183,
+      "checksumSha256": null,
+      "createdAtMillis": 1792027996000,
+      "updatedAtMillis": 1792561335000,
+      "resourceUpdatedAtMillis": 1792030296000,
+      "downloadCount": 18,
+      "sourceVerified": false,
+      "availability": "unknown",
+      "statusSource": "unknown",
+      "lastCheckedAtMillis": null,
+      "contentRating": "sfw",
+      "note": "公开页面显示提供百度网盘/夸克网盘，但没有公开分享 URL；应用只能打开来源页，不把来源页冒充成网盘分享。"
+    },
+    {
+      "id": "letmoe-9109-quark-tutorial",
+      "workId": "summer-pockets",
+      "provider": "鲲 Galgame / LetMoe 公开页面（解压教程）",
+      "providerId": "letmoe",
+      "pageTitle": "夏日口袋 解压教程与工具（公开 Quark 分享）",
+      "pageUrl": "https://example.invalid/resource/9109",
+      "languages": [
+        "zh-cn"
+      ],
+      "platforms": [
+        "win",
+        "and"
+      ],
+      "versionLabel": null,
+      "access": "cloud_share",
+      "downloadUrl": null,
+      "shareUrl": "https://pan.quark.cn/s/EXAMPLE_TUTORIAL",
+      "shareCode": null,
+      "shareHosts": [
+        "夸克网盘"
+      ],
+      "fileName": null,
+      "fileSizeBytes": null,
+      "checksumSha256": null,
+      "createdAtMillis": null,
+      "updatedAtMillis": null,
+      "resourceUpdatedAtMillis": null,
+      "downloadCount": null,
+      "sourceVerified": false,
+      "availability": "unknown",
+      "statusSource": "unknown",
+      "lastCheckedAtMillis": null,
+      "contentRating": "sfw",
+      "note": "这是来源页公开的解压教程与工具分享，不是游戏本体；用于验证网盘外部衔接。"
+    },
+    {
+      "id": "agstore-download-test",
+      "workId": "narcissu",
+      "provider": "AG Store 下载链路测试",
+      "providerId": "agstore-test",
+      "pageTitle": "远程索引 JSON（下载链路测试，非游戏）",
+      "pageUrl": "https://example.invalid/ag-store-index-test",
+      "languages": [
+        "en"
+      ],
+      "platforms": [
+        "android"
+      ],
+      "versionLabel": "test",
+      "access": "direct",
+      "downloadUrl": "https://raw.githubusercontent.com/example/ag-store-index-test/main/games.json",
+      "shareUrl": null,
+      "shareCode": null,
+      "shareHosts": [],
+      "fileName": "ag-store-download-test.json",
+      "fileSizeBytes": 10685,
+      "checksumSha256": "1664d33f702b74a0b7f40f4a0d4921f6374633cc3e6292a4633cdb34db6dfe00",
+      "createdAtMillis": null,
+      "updatedAtMillis": null,
+      "resourceUpdatedAtMillis": null,
+      "downloadCount": null,
+      "sourceVerified": false,
+      "availability": "unknown",
+      "statusSource": "unknown",
+      "lastCheckedAtMillis": null,
+      "contentRating": "sfw",
+      "note": "仅用于验证应用内直链下载、进度、取消和文件打开；下载的是公开 JSON，不是游戏资源。"
+    }
+  ]
+}

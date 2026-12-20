@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-10-30",
+  "note": "内置规则包：VNDB",
+  "rules": [
+    {
+      "id": "vndb",
+      "name": "VNDB",
+      "version": 2,
+      "enabled": true,
+      "type": "public_json",
+      "sourceUrl": "https://vndb.org",
+      "searchUrlTemplate": "https://api.vndb.org/kana/vn",
+      "searchMethod": "POST",
+      "searchBodyTemplate": "{\"filters\":[\"search\",\"=\",\"{query}\"],\"fields\":\"id,title,alttitle,image.url,platforms,released,developers.name,description\",\"results\":6}",
+      "resultPath": "results",
+      "fields": {
+        "title": "title",
+        "originalTitle": "alttitle",
+        "externalId": "id",
+        "cover": "image.url",
+        "author": "developers.0.name",
+        "platform": "platforms",
+        "description": "description"
+      },
+      "detailUrlTemplate": "https://vndb.org/{id}",
+      "access": "source_page",
+      "timeoutMillis": 12000,
+      "cacheTtlSeconds": 86400,
+      "maxResults": 6,
+      "enrichment": "vndb",
+      "capabilities": [
+        "metadata"
+      ],
+      "multiWork": true,
+      "verification": "verified",
+      "verificationNote": "VNDB 官方公开 API；只提供资料，不提供下载入口。",
+      "note": "VNDB 公开 API 只提供作品资料和平台，不提供 APK；作为资料来源，不计入下载来源。"
+    }
+  ]
+}

@@ -1,0 +1,1809 @@
+{
+  "object": "list",
+  "items": [
+    {
+      "object": "galgame_resource",
+      "id": "80909",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win",
+        "and"
+      ],
+      "resource_runtimes": [
+        "native-win",
+        "onscripter",
+        "tyranor",
+        "tyranor-next",
+        "emulator"
+      ],
+      "title": "示例资源 80909",
+      "version_label": null,
+      "size": "4.81 GB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 68,
+      "created_at": "2026-11-18T14:51:21Z",
+      "updated_at": "2026-11-18T14:51:21Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "80908",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win",
+        "and"
+      ],
+      "resource_runtimes": [
+        "native-win",
+        "onscripter",
+        "tyranor",
+        "tyranor-next",
+        "emulator"
+      ],
+      "title": "示例资源 80908",
+      "version_label": null,
+      "size": "4.81 GB",
+      "provider_names": [
+        "夸克网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 48,
+      "created_at": "2026-11-18T14:51:14Z",
+      "updated_at": "2026-11-18T14:51:14Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "80399",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win",
+        "and"
+      ],
+      "resource_runtimes": [
+        "native-win",
+        "native-and",
+        "onscripter"
+      ],
+      "title": "示例资源 80399",
+      "version_label": null,
+      "size": "4.6 GB",
+      "provider_names": [
+        "share.mmyacg.moe"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 25,
+      "created_at": "2026-11-17T03:13:52Z",
+      "updated_at": "2026-11-17T03:13:52Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "80398",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win",
+        "and"
+      ],
+      "resource_runtimes": [
+        "native-win",
+        "native-and",
+        "onscripter"
+      ],
+      "title": "示例资源 80398",
+      "version_label": null,
+      "size": "4.6 GB",
+      "provider_names": [
+        "迅雷云盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 22,
+      "created_at": "2026-11-17T03:13:47Z",
+      "updated_at": "2026-11-17T03:13:47Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "80397",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win",
+        "and"
+      ],
+      "resource_runtimes": [
+        "native-win",
+        "native-and",
+        "onscripter"
+      ],
+      "title": "示例资源 80397",
+      "version_label": null,
+      "size": "4.6 GB",
+      "provider_names": [
+        "百度网盘",
+        "夸克网盘",
+        "UC 网盘",
+        "和彩云 (移动云盘)"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 84,
+      "created_at": "2026-11-17T03:13:43Z",
+      "updated_at": "2026-11-17T03:13:43Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "64056",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "emulator"
+      ],
+      "title": "示例资源 64056",
+      "version_label": null,
+      "size": "4.8 GB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 105,
+      "created_at": "2026-10-01T15:44:50Z",
+      "updated_at": "2026-12-17T07:38:54Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "62971",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 62971",
+      "version_label": null,
+      "size": "4 GB",
+      "provider_names": [
+        "夸克网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 38,
+      "created_at": "2026-09-29T04:23:15Z",
+      "updated_at": "2026-12-16T12:43:42Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "51356",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [],
+      "resource_runtimes": [
+        "emulator"
+      ],
+      "title": "示例资源 51356",
+      "version_label": null,
+      "size": "4.8 GB",
+      "provider_names": [
+        "夸克网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 94,
+      "created_at": "2026-09-15T02:19:28Z",
+      "updated_at": "2026-12-17T07:23:43Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "51355",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 51355",
+      "version_label": null,
+      "size": "4.8 GB",
+      "provider_names": [
+        "夸克网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 90,
+      "created_at": "2026-09-15T02:19:26Z",
+      "updated_at": "2026-12-17T07:23:43Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "50784",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [],
+      "resource_runtimes": [
+        "emulator"
+      ],
+      "title": "示例资源 50784",
+      "version_label": null,
+      "size": "4.8 GB",
+      "provider_names": [
+        "game.sakugal.one"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 51,
+      "created_at": "2026-09-15T02:00:51Z",
+      "updated_at": "2026-12-17T07:21:40Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "50783",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 50783",
+      "version_label": null,
+      "size": "4.8 GB",
+      "provider_names": [
+        "game.sakugal.one"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 35,
+      "created_at": "2026-09-15T02:00:49Z",
+      "updated_at": "2026-12-17T07:21:40Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "43464",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 43464",
+      "version_label": null,
+      "size": "3.82 GB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 120,
+      "created_at": "2026-08-22T16:19:35Z",
+      "updated_at": "2026-09-27T04:46:42Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "43462",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win",
+        "and"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 43462",
+      "version_label": null,
+      "size": "4.03 GB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 139,
+      "created_at": "2026-08-22T16:17:44Z",
+      "updated_at": "2026-09-27T04:46:36Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "42220",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 42220",
+      "version_label": null,
+      "size": "4400 GB",
+      "provider_names": [
+        "meloneat.top"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 12,
+      "created_at": "2026-08-12T12:15:43Z",
+      "updated_at": "2026-08-12T12:15:43Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "40589",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 40589",
+      "version_label": null,
+      "size": "2.7 GB",
+      "provider_names": [
+        "galgame.zone"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 33,
+      "created_at": "2026-08-03T10:14:36Z",
+      "updated_at": "2026-08-03T10:14:36Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "39623",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "and"
+      ],
+      "resource_runtimes": [
+        "native-and"
+      ],
+      "title": "示例资源 39623",
+      "version_label": null,
+      "size": "1.31 GB",
+      "provider_names": [
+        "和彩云 (移动云盘)"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 55,
+      "created_at": "2026-07-30T16:46:15Z",
+      "updated_at": "2026-07-30T16:46:15Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "38391",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "and"
+      ],
+      "resource_runtimes": [
+        "native-and"
+      ],
+      "title": "示例资源 38391",
+      "version_label": null,
+      "size": "1 GB",
+      "provider_names": [
+        "guangyapan.com"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 36,
+      "created_at": "2026-07-27T22:31:41Z",
+      "updated_at": "2026-07-27T22:31:41Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "30733",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "collection",
+      "resource_languages": [
+        "zh-cn",
+        "ja-jp",
+        "zh-tw",
+        "en-us"
+      ],
+      "resource_platforms": [
+        "win",
+        "and",
+        "dvd"
+      ],
+      "resource_runtimes": [
+        "native-win",
+        "native-and",
+        "tyranor-next",
+        "gamehub",
+        "tyranor"
+      ],
+      "title": "示例资源 30733",
+      "version_label": "unknown",
+      "size": "189.78 GB",
+      "provider_names": [
+        "鲲 Galgame 论坛"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 60,
+      "created_at": "2026-06-20T00:14:10Z",
+      "updated_at": "2026-09-25T15:13:45Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "30549",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "and"
+      ],
+      "resource_runtimes": [
+        "native-and"
+      ],
+      "title": "示例资源 30549",
+      "version_label": null,
+      "size": "1.3 GB",
+      "provider_names": [
+        "和彩云 (移动云盘)"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 97,
+      "created_at": "2026-06-19T10:05:19Z",
+      "updated_at": "2026-06-19T10:05:19Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "26754",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "and"
+      ],
+      "resource_runtimes": [
+        "native-and"
+      ],
+      "title": "示例资源 26754",
+      "version_label": null,
+      "size": "1.1 GB",
+      "provider_names": [
+        "和彩云 (移动云盘)"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 137,
+      "created_at": "2026-05-06T12:44:25Z",
+      "updated_at": "2026-06-04T17:45:44Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "24386",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 24386",
+      "version_label": null,
+      "size": "4 GB",
+      "provider_names": [
+        "koyso.com"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 81,
+      "created_at": "2026-04-12T04:06:15Z",
+      "updated_at": "2026-06-04T18:15:10Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "23529",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win",
+        "winlator",
+        "gamehub",
+        "kirikiroid2",
+        "onscripter",
+        "tyranor"
+      ],
+      "title": "示例资源 23529",
+      "version_label": null,
+      "size": "4.84 GB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 372,
+      "created_at": "2026-04-04T13:12:59Z",
+      "updated_at": "2026-06-04T17:48:41Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "23528",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 23528",
+      "version_label": null,
+      "size": "4.84 GB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 193,
+      "created_at": "2026-04-04T13:12:54Z",
+      "updated_at": "2026-06-04T18:47:45Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "23527",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win",
+        "winlator",
+        "gamehub",
+        "kirikiroid2",
+        "onscripter",
+        "tyranor"
+      ],
+      "title": "示例资源 23527",
+      "version_label": null,
+      "size": "4.84 GB",
+      "provider_names": [
+        "夸克网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 369,
+      "created_at": "2026-04-04T13:12:46Z",
+      "updated_at": "2026-06-04T18:45:08Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "23526",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 23526",
+      "version_label": null,
+      "size": "4.84 GB",
+      "provider_names": [
+        "夸克网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 251,
+      "created_at": "2026-04-04T13:12:38Z",
+      "updated_at": "2026-06-04T18:50:05Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "23288",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "and"
+      ],
+      "resource_runtimes": [
+        "native-and"
+      ],
+      "title": "示例资源 23288",
+      "version_label": null,
+      "size": "1.2 GB",
+      "provider_names": [
+        "和彩云 (移动云盘)"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 144,
+      "created_at": "2026-04-01T13:20:39Z",
+      "updated_at": "2026-06-04T05:18:23Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "22272",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "and"
+      ],
+      "resource_runtimes": [
+        "kirikiroid2"
+      ],
+      "title": "示例资源 22272",
+      "version_label": null,
+      "size": "900 MB",
+      "provider_names": [
+        "123 云盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 119,
+      "created_at": "2026-03-21T04:35:37Z",
+      "updated_at": "2026-06-04T20:25:02Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "20656",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "and"
+      ],
+      "resource_runtimes": [
+        "kirikiroid2"
+      ],
+      "title": "示例资源 20656",
+      "version_label": null,
+      "size": "996 MB",
+      "provider_names": [
+        "迅雷云盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 80,
+      "created_at": "2026-02-25T08:48:13Z",
+      "updated_at": "2026-06-04T08:39:34Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "20654",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "and"
+      ],
+      "resource_runtimes": [
+        "kirikiroid2"
+      ],
+      "title": "示例资源 20654",
+      "version_label": null,
+      "size": "996 MB",
+      "provider_names": [
+        "夸克网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 264,
+      "created_at": "2026-02-25T08:46:31Z",
+      "updated_at": "2026-06-04T07:13:56Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "20575",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 20575",
+      "version_label": null,
+      "size": "8.05 GB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 213,
+      "created_at": "2026-02-24T13:48:00Z",
+      "updated_at": "2026-06-04T13:05:43Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "19298",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 19298",
+      "version_label": null,
+      "size": "4.84 GB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 350,
+      "created_at": "2026-02-04T07:43:11Z",
+      "updated_at": "2026-06-04T11:53:20Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "19297",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 19297",
+      "version_label": null,
+      "size": "4.84 GB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 321,
+      "created_at": "2026-02-04T07:42:52Z",
+      "updated_at": "2026-06-04T13:09:57Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "19207",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 19207",
+      "version_label": null,
+      "size": "453 MB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 124,
+      "created_at": "2026-02-02T06:56:56Z",
+      "updated_at": "2026-06-04T17:06:10Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "17638",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 17638",
+      "version_label": null,
+      "size": "8.02 GB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 293,
+      "created_at": "2026-01-07T12:15:58Z",
+      "updated_at": "2026-06-04T13:06:17Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "6549",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 6549",
+      "version_label": null,
+      "size": "3.3 GB",
+      "provider_names": [
+        "LycorisGal"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 1677,
+      "created_at": "2025-05-28T14:57:43Z",
+      "updated_at": "2026-06-04T16:36:56Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "4146",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "collection",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 4146",
+      "version_label": null,
+      "size": "8 GB",
+      "provider_names": [
+        "PikPak"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 800,
+      "created_at": "2025-02-17T19:04:07Z",
+      "updated_at": "2026-06-04T18:41:42Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "1505",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 1505",
+      "version_label": null,
+      "size": "3.65 GB",
+      "provider_names": [
+        "OneDrive"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 885,
+      "created_at": "2024-06-30T05:07:33Z",
+      "updated_at": "2026-06-04T06:25:21Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "238",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 238",
+      "version_label": null,
+      "size": "2.76 GB",
+      "provider_names": [
+        "真红小站"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "valid",
+      "download_count": 784,
+      "created_at": "2024-04-25T19:12:03Z",
+      "updated_at": "2026-06-04T07:13:42Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "43465",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 43465",
+      "version_label": null,
+      "size": "3.82 GB",
+      "provider_names": [
+        "夸克网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "expired",
+      "download_count": 87,
+      "created_at": "2026-08-22T16:20:18Z",
+      "updated_at": "2026-12-07T04:44:32Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "43463",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win",
+        "and"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 43463",
+      "version_label": null,
+      "size": "4.03 GB",
+      "provider_names": [
+        "夸克网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "expired",
+      "download_count": 99,
+      "created_at": "2026-08-22T16:18:19Z",
+      "updated_at": "2026-12-07T04:45:27Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "25114",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "collection",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 25114",
+      "version_label": null,
+      "size": "9.31 GB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "expired",
+      "download_count": 452,
+      "created_at": "2026-04-19T15:44:54Z",
+      "updated_at": "2026-06-04T15:16:29Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "20655",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "and"
+      ],
+      "resource_runtimes": [
+        "kirikiroid2"
+      ],
+      "title": "示例资源 20655",
+      "version_label": null,
+      "size": "996 MB",
+      "provider_names": [
+        "百度网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "expired",
+      "download_count": 175,
+      "created_at": "2026-02-25T08:47:52Z",
+      "updated_at": "2026-06-04T04:36:07Z"
+    },
+    {
+      "object": "galgame_resource",
+      "id": "190",
+      "work": {
+        "object": "work",
+        "id": "86",
+        "display_name": "クラナド",
+        "is_nsfw": false
+      },
+      "author": {
+        "object": "user",
+        "id": "0",
+        "name": "example-user",
+        "avatar": null,
+        "avatar_frame": null
+      },
+      "resource_type": "game",
+      "resource_languages": [
+        "zh-cn"
+      ],
+      "resource_platforms": [
+        "win"
+      ],
+      "resource_runtimes": [
+        "native-win"
+      ],
+      "title": "示例资源 190",
+      "version_label": null,
+      "size": "3.9 GB",
+      "provider_names": [
+        "夸克网盘"
+      ],
+      "content": {
+        "object": "document",
+        "children": []
+      },
+      "state": "expired",
+      "download_count": 687,
+      "created_at": "2024-04-25T04:34:04Z",
+      "updated_at": "2026-06-04T04:27:35Z"
+    }
+  ],
+  "total": 43,
+  "total_relation": "eq"
+}

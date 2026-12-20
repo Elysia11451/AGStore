@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-10-30",
+  "note": "内置规则包：itch.io Android VN",
+  "rules": [
+    {
+      "id": "itch",
+      "name": "itch.io Android VN",
+      "version": 2,
+      "enabled": true,
+      "type": "public_html",
+      "sourceUrl": "https://itch.io",
+      "searchUrlTemplate": "https://itch.io/search?q={query}",
+      "resultPath": null,
+      "selectors": {
+        "result": "div.game_cell",
+        "title": "a.title",
+        "url": "a.title@href",
+        "cover": "img@data-lazy_src",
+        "description": ".game_text",
+        "author": ".game_author a",
+        "platformMarker": "span.icon-android"
+      },
+      "access": "official_store",
+      "timeoutMillis": 15000,
+      "cacheTtlSeconds": 1800,
+      "maxResults": 8,
+      "capabilities": [
+        "metadata"
+      ],
+      "multiWork": true,
+      "verification": "unverified",
+      "verificationNote": "官方商店/作品页，不是官方免费 Android 直链；不满足下载来源资格，只作资料与外部入口。",
+      "note": "公开 HTML 搜索结果；下载/购买在 itch.io 官方页面完成，不伪造直链。"
+    }
+  ]
+}

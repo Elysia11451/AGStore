@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-20",
+  "note": "SearchGal 下载来源规则：一次请求聚合多个资源站；主实例失败时回退到备用实例。",
+  "rules": [
+    {
+      "id": "searchgal",
+      "name": "SearchGal 聚合资源",
+      "version": 1,
+      "enabled": true,
+      "type": "searchgal_api",
+      "sourceUrl": "https://searchgal.top/",
+      "searchUrlTemplate": "https://netlify.api.searchgal.top/gal",
+      "fallbackSearchUrls": [
+        "https://gal.0721ciallo.top/gal"
+      ],
+      "searchMethod": "POST",
+      "searchBodyTemplate": "game={query}",
+      "access": "source_page",
+      "timeoutMillis": 25000,
+      "cacheTtlSeconds": 900,
+      "maxResults": 20,
+      "capabilities": [
+        "download"
+      ],
+      "sourceKind": "resource_site",
+      "multiWork": true,
+      "contentRating": "sfw",
+      "verification": "verified",
+      "verificationNote": "2026-12-20 实测：主实例 netlify.api.searchgal.top 与备用实例 gal.0721ciallo.top 均可通过 POST 表单返回 SSE；单次搜索覆盖 17-28 个站点，部分站点会返回 403 或超时。",
+      "note": "聚合多个 Galgame 资源站的搜索入口；只读取搜索结果页、网盘或文件链接，不执行第三方代码；资源可用性与年龄分级未核验。"
+    }
+  ]
+}

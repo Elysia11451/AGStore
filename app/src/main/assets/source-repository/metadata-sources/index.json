@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "repository": "AG Store 内置规则仓库",
+  "category": "metadata",
+  "updatedAt": "2026-12-20",
+  "rules": [
+    {
+      "id": "vndb",
+      "name": "VNDB",
+      "version": 2,
+      "file": "vndb.json",
+      "sha256": "631a90ae84807a8b5c61a5afed67936474f5cb03b68722557ee5d0d537fd066b",
+      "capabilities": [
+        "metadata"
+      ],
+      "sourceKind": null,
+      "minAppVersionCode": 14,
+      "note": "VNDB 公开 API 只提供作品资料和平台，不提供 APK；作为资料来源，不计入下载来源。"
+    },
+    {
+      "id": "nextmoe",
+      "name": "NextMoe 未萌资料",
+      "version": 1,
+      "file": "nextmoe.json",
+      "sha256": "4eff2e826f391a1cb57a00b1f6c136f823d8477972d9bec8cfcd6da8cb2d6fab",
+      "capabilities": [
+        "metadata"
+      ],
+      "sourceKind": null,
+      "minAppVersionCode": 16,
+      "note": "匿名可读的六源对齐作品资料；只提供作品资料与来源页，不提供 APK。"
+    },
+    {
+      "id": "galzone",
+      "name": "Gal 领域 Android 列表",
+      "version": 2,
+      "file": "galzone.json",
+      "sha256": "177d320482edd2e54bcc1526761ea683ffc50bd0dac1484c1924b27d21cf996e",
+      "capabilities": [
+        "metadata"
+      ],
+      "sourceKind": null,
+      "minAppVersionCode": 14,
+      "note": "公开 HTML 目录；只作为作品资料/来源页。"
+    },
+    {
+      "id": "itch",
+      "name": "itch.io Android VN",
+      "version": 2,
+      "file": "itch.json",
+      "sha256": "c34c10fe43be7be41f970a2aec9b95af35fb59e294ee67ec556c3aa1edb83eda",
+      "capabilities": [
+        "metadata"
+      ],
+      "sourceKind": null,
+      "minAppVersionCode": 14,
+      "note": "公开 HTML 搜索结果；下载/购买在 itch.io 官方页面完成，不伪造直链。"
+    },
+    {
+      "id": "official-play-stub",
+      "name": "Google Play 官方商店（实验）",
+      "version": 2,
+      "file": "official-play-stub.json",
+      "sha256": "a5e183a7f1f32ab0918735f23ae80e8dc28ce27f8ef0a314a4b8f49d453e99b4",
+      "capabilities": [
+        "metadata"
+      ],
+      "sourceKind": null,
+      "minAppVersionCode": 14,
+      "note": "实验规则。Google Play 搜索页是大型动态 HTML，当前未作为默认启用来源。"
+    }
+  ]
+}

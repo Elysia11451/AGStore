@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "repository": "AG Store 内置规则仓库",
+  "updatedAt": "2026-12-20",
+  "note": "随 APK 离线可用的声明式规则仓库；社区仓库可用同样的目录结构托管。",
+  "channels": [
+    {
+      "category": "download",
+      "index": "download-sources/index.json"
+    },
+    {
+      "category": "metadata",
+      "index": "metadata-sources/index.json"
+    }
+  ]
+}

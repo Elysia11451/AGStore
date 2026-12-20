@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-20",
+  "note": "1.1.0 内置规则：只保留大佬/汉化组或可核验的公开资源来源；移除 GitHub 泛搜索与同人作品规则，新增 NextMoe 官方案例资料源。",
+  "rules": [
+    {
+      "id": "kun",
+      "name": "鲲 Galgame",
+      "version": 2,
+      "enabled": true,
+      "type": "kun_api",
+      "sourceUrl": "https://www.kungal.com",
+      "searchUrlTemplate": "https://www.kungal.com/api/v1/search/works?q={query}&limit=5&include_nsfw=false",
+      "timeoutMillis": 30000,
+      "cacheTtlSeconds": 600,
+      "maxResults": 3,
+      "access": "cloud_share",
+      "contentRating": "sfw",
+      "capabilities": [
+        "download"
+      ],
+      "sourceKind": "resource_site",
+      "multiWork": true,
+      "verification": "verified",
+      "verificationNote": "2026-10-30 实测公开 API：search/works、works/{id}/resources、POST galgame-resources/{id}/downloads 均可匿名访问；混合平台资源不按 Windows 过滤。",
+      "note": "公开 API 搜索作品、读取资源帖并匿名换取网盘分享链接与提取码；网盘入口交给云析，直链仅接受确认的 APK 文件。"
+    },
+    {
+      "id": "letmoe",
+      "name": "LetMoe 公开接口",
+      "version": 2,
+      "enabled": true,
+      "type": "public_json",
+      "sourceUrl": "https://www.letmoe.com",
+      "searchUrlTemplate": "https://www.letmoe.com/api/v1/search?q={query}&type=game",
+      "searchMethod": "GET",
+      "resultPath": "data.items",
+      "fields": {
+        "title": "name",
+        "externalId": "work_id",
+        "author": "company",
+        "cover": "cover_hash"
+      },
+      "coverUrlTemplate": "https://image.letmoe.iloveren.link/{hash:0:2}/{hash:2:2}/{value}.webp",
+      "access": "cloud_share",
+      "timeoutMillis": 15000,
+      "cacheTtlSeconds": 600,
+      "maxResults": 3,
+      "enrichment": "letmoe",
+      "capabilities": [
+        "download"
+      ],
+      "sourceKind": "resource_site",
+      "multiWork": true,
+      "verification": "verified",
+      "verificationNote": "2026-10-29 匿名实测搜索/资源/reveal 接口；网盘与直链分开标注。",
+      "note": "公开 JSON：搜索、作品资源、reveal 接口均可匿名读取。网盘入口交给云析；直链仅在 URL 确认为 .apk 时进入下载器。"
+    },
+    {
+      "id": "vndb",
+      "name": "VNDB",
+      "version": 2,
+      "enabled": true,
+      "type": "public_json",
+      "sourceUrl": "https://vndb.org",
+      "searchUrlTemplate": "https://api.vndb.org/kana/vn",
+      "searchMethod": "POST",
+      "searchBodyTemplate": "{\"filters\":[\"search\",\"=\",\"{query}\"],\"fields\":\"id,title,alttitle,image.url,platforms,released,developers.name,description\",\"results\":6}",
+      "resultPath": "results",
+      "fields": {
+        "title": "title",
+        "originalTitle": "alttitle",
+        "externalId": "id",
+        "cover": "image.url",
+        "author": "developers.0.name",
+        "platform": "platforms",
+        "description": "description"
+      },
+      "detailUrlTemplate": "https://vndb.org/{id}",
+      "access": "source_page",
+      "timeoutMillis": 12000,
+      "cacheTtlSeconds": 86400,
+      "maxResults": 6,
+      "enrichment": "vndb",
+      "capabilities": [
+        "metadata"
+      ],
+      "multiWork": true,
+      "verification": "verified",
+      "verificationNote": "VNDB 官方公开 API；只提供资料，不提供下载入口。",
+      "note": "VNDB 公开 API 只提供作品资料和平台，不提供 APK；作为资料来源，不计入下载来源。"
+    },
+    {
+      "id": "nextmoe",
+      "name": "NextMoe 未萌资料",
+      "version": 1,
+      "enabled": true,
+      "type": "nextmoe_api",
+      "sourceUrl": "https://www.nextmoe.com",
+      "searchUrlTemplate": "https://api.nextmoe.dev/v2/catalog/works?q={query}&limit=6&nsfw=false&include=covers,companies,intros,ratings,tags,refs",
+      "searchMethod": "GET",
+      "access": "source_page",
+      "timeoutMillis": 15000,
+      "cacheTtlSeconds": 3600,
+      "maxResults": 6,
+      "capabilities": [
+        "metadata"
+      ],
+      "multiWork": true,
+      "verification": "verified",
+      "verificationNote": "2026-12-20 匿名实测：/v2/catalog/works?q=CLANNAD&include=covers,companies,intros,ratings,tags,refs 返回作品、封面、会社、简介与 refs；匿名额度约 30 次/分、1000 次/日。",
+      "note": "六源对齐资料（VNDB / Bangumi / 批评空间 / DLsite / ci-en / Getchu）。只提供作品资料与来源页，不提供 APK。"
+    },
+    {
+      "id": "galzone",
+      "name": "Gal 领域 Android 列表",
+      "version": 2,
+      "enabled": true,
+      "type": "public_html",
+      "sourceUrl": "https://galgame.zone",
+      "searchUrlTemplate": "https://galgame.zone/games?keyword={query}",
+      "selectors": {
+        "result": "a.group",
+        "title": "img@alt",
+        "url": "@href",
+        "cover": "img@src"
+      },
+      "access": "source_page",
+      "timeoutMillis": 15000,
+      "cacheTtlSeconds": 1800,
+      "maxResults": 8,
+      "capabilities": [
+        "metadata"
+      ],
+      "multiWork": true,
+      "verification": "unverified",
+      "verificationNote": "只有作品资料/来源页，未发现公开 APK 直链或网盘分享；不计入下载来源。",
+      "note": "公开 HTML 目录；只作为作品资料/来源页。"
+    },
+    {
+      "id": "itch",
+      "name": "itch.io Android VN",
+      "version": 2,
+      "enabled": true,
+      "type": "public_html",
+      "sourceUrl": "https://itch.io",
+      "searchUrlTemplate": "https://itch.io/search?q={query}",
+      "resultPath": null,
+      "selectors": {
+        "result": "div.game_cell",
+        "title": "a.title",
+        "url": "a.title@href",
+        "cover": "img@data-lazy_src",
+        "description": ".game_text",
+        "author": ".game_author a",
+        "platformMarker": "span.icon-android"
+      },
+      "access": "official_store",
+      "timeoutMillis": 15000,
+      "cacheTtlSeconds": 1800,
+      "maxResults": 8,
+      "capabilities": [
+        "metadata"
+      ],
+      "multiWork": true,
+      "verification": "unverified",
+      "verificationNote": "官方商店/作品页，不是官方免费 Android 直链；不满足下载来源资格，只作资料与外部入口。",
+      "note": "公开 HTML 搜索结果；下载/购买在 itch.io 官方页面完成，不伪造直链。"
+    },
+    {
+      "id": "official-play-stub",
+      "name": "Google Play 官方商店（实验）",
+      "version": 2,
+      "enabled": false,
+      "type": "official_store",
+      "sourceUrl": "https://play.google.com",
+      "searchUrlTemplate": "https://play.google.com/store/search?q={query}&c=apps",
+      "selectors": {
+        "result": "a.Si6A0c",
+        "title": "a.Si6A0c",
+        "url": "@href",
+        "cover": "img@src"
+      },
+      "access": "official_store",
+      "timeoutMillis": 20000,
+      "cacheTtlSeconds": 1800,
+      "maxResults": 5,
+      "capabilities": [
+        "metadata"
+      ],
+      "multiWork": true,
+      "verification": "suspended",
+      "verificationNote": "动态 HTML 无稳定搜索 API；默认关闭。",
+      "note": "实验规则。Google Play 搜索页是大型动态 HTML，当前未作为默认启用来源。"
+    },
+    {
+      "id": "searchgal",
+      "name": "SearchGal 聚合资源",
+      "version": 1,
+      "enabled": true,
+      "type": "searchgal_api",
+      "sourceUrl": "https://searchgal.top/",
+      "searchUrlTemplate": "https://netlify.api.searchgal.top/gal",
+      "fallbackSearchUrls": [
+        "https://gal.0721ciallo.top/gal"
+      ],
+      "searchMethod": "POST",
+      "searchBodyTemplate": "game={query}",
+      "access": "source_page",
+      "timeoutMillis": 25000,
+      "cacheTtlSeconds": 900,
+      "maxResults": 20,
+      "capabilities": [
+        "download"
+      ],
+      "sourceKind": "resource_site",
+      "multiWork": true,
+      "contentRating": "sfw",
+      "verification": "verified",
+      "verificationNote": "2026-12-20 实测：主实例 netlify.api.searchgal.top 与备用实例 gal.0721ciallo.top 均可通过 POST 表单返回 SSE；单次搜索覆盖 17-28 个站点，部分站点会返回 403 或超时。",
+      "note": "聚合多个 Galgame 资源站的搜索入口；只读取搜索结果页、网盘或文件链接，不执行第三方代码；资源可用性与年龄分级未核验。"
+    }
+  ]
+}

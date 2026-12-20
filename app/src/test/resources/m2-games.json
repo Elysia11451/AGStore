@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-10-27T03:00:00+08:00",
+  "isDemoData": false,
+  "disclaimer": "本索引为 M2 测试目录，仅收录一小批全年龄真实作品。作品身份与基础资料经 VNDB 官方 API 核对；来源页链接经 HTTP 可访问性检查，资源可用状态保持 unknown，不代表可购买、可下载或长期有效。",
+  "games": [
+    {
+      "id": "narcissu",
+      "title": "narcissu",
+      "originalTitle": null,
+      "developer": "Stage-nana / Regista Co.,Ltd.",
+      "releaseYear": 2005,
+      "ageRating": "全年龄（本地标注）",
+      "tagline": "Stage-nana 于 2005 年发行的全年龄视觉小说。",
+      "summary": "本条目的标题、开发者与发行信息已按 VNDB v10 核对。VNDB 记录显示原语言为日语，2005-08-02 发行，开发者包含 Stage-nana 与 Regista Co.,Ltd.。详情页会在联网时从 VNDB 官方 API 补充原名、别名、语言与平台；本应用不抓取或展示 VNDB 的简介、封面、评分与截图。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Android"
+      ],
+      "languages": [
+        "日语",
+        "英语",
+        "简体中文",
+        "繁体中文"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#2F5D8A",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [
+        "ナルキッソス",
+        "ナルキ"
+      ],
+      "vndbId": "v10"
+    },
+    {
+      "id": "planetarian",
+      "title": "planetarian ~Chiisana Hoshi no Yume~",
+      "originalTitle": "planetarian ～ちいさなほしのゆめ～",
+      "developer": "Key",
+      "releaseYear": 2004,
+      "ageRating": "全年龄（本地标注）",
+      "tagline": "Key 于 2004 年发行的全年龄视觉小说。",
+      "summary": "本条目的标题、原名、开发者与发行信息已按 VNDB v34 核对。VNDB 记录显示原语言为日语，2004-11-29 发行，开发者为 Key。详情页会在联网时从 VNDB 官方 API 补充别名、语言与平台；本应用不抓取或展示 VNDB 的简介、封面、评分与截图。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Android"
+      ],
+      "languages": [
+        "日语",
+        "英语",
+        "简体中文",
+        "繁体中文"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#3A6EA5",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [
+        "星之夢"
+      ],
+      "vndbId": "v34"
+    },
+    {
+      "id": "harmonia",
+      "title": "Harmonia",
+      "originalTitle": "Harmonia -ハルモニア-",
+      "developer": "Key",
+      "releaseYear": 2016,
+      "ageRating": "全年龄（本地标注）",
+      "tagline": "Key 于 2016 年发行的全年龄视觉小说。",
+      "summary": "本条目的标题、原名、开发者与发行信息已按 VNDB v16510 核对。VNDB 记录显示原语言为日语，2016-09-23 发行，开发者为 Key。详情页会在联网时从 VNDB 官方 API 补充别名、语言与平台；本应用不抓取或展示 VNDB 的简介、封面、评分与截图。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "languages": [
+        "日语",
+        "英语",
+        "简体中文"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#7A5C9E",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [],
+      "vndbId": "v16510"
+    },
+    {
+      "id": "clannad",
+      "title": "CLANNAD",
+      "originalTitle": null,
+      "developer": "Key",
+      "releaseYear": 2004,
+      "ageRating": "全年龄（本地标注）",
+      "tagline": "Key 于 2004 年发行的全年龄视觉小说。",
+      "summary": "本条目的标题、开发者与发行信息已按 VNDB v4 核对。VNDB 记录显示原语言为日语，2004-04-28 发行，开发者为 Key。详情页会在联网时从 VNDB 官方 API 补充别名、语言与平台；本应用不抓取或展示 VNDB 的简介、封面、评分与截图。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "languages": [
+        "日语",
+        "英语",
+        "简体中文"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#B0672F",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [
+        "クラナド",
+        "团子大家族"
+      ],
+      "vndbId": "v4"
+    },
+    {
+      "id": "summer-pockets",
+      "title": "Summer Pockets",
+      "originalTitle": null,
+      "developer": "Key",
+      "releaseYear": 2018,
+      "ageRating": "全年龄（本地标注）",
+      "tagline": "Key 于 2018 年发行的全年龄视觉小说。",
+      "summary": "本条目的标题、开发者与发行信息已按 VNDB v20424 核对。VNDB 记录显示原语言为日语，2018-06-29 发行，开发者为 Key。详情页会在联网时从 VNDB 官方 API 补充别名、语言与平台；本应用不抓取或展示 VNDB 的简介、封面、评分与截图。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "languages": [
+        "日语",
+        "英语",
+        "简体中文"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#3A7F7A",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [
+        "サマーポケッツ",
+        "サマポケ",
+        "SumPock",
+        "Samapoke",
+        "夏日口袋",
+        "Summer Pockets(無印)",
+        "SPRB"
+      ],
+      "vndbId": "v20424"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-narcissu-steam",
+      "site": "steam",
+      "siteName": "Steam",
+      "pageUrl": "https://store.steampowered.com/app/264380/",
+      "pageTitle": "Narcissu 1st & 2nd",
+      "workId": "narcissu",
+      "languages": [
+        "English",
+        "Japanese"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "versionLabel": null,
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1793041200000,
+      "note": "2026-10-27 通过 HTTP 请求确认该页面可访问（状态码 200）；未验证购买、区域、版本或下载可用性。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-planetarian-steam",
+      "site": "steam",
+      "siteName": "Steam",
+      "pageUrl": "https://store.steampowered.com/app/623080/",
+      "pageTitle": "planetarian HD",
+      "workId": "planetarian",
+      "languages": [
+        "Simplified Chinese",
+        "Japanese",
+        "German",
+        "Traditional Chinese",
+        "French",
+        "Spanish",
+        "English"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "versionLabel": null,
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1793041200000,
+      "note": "2026-10-27 通过 HTTP 请求确认该页面可访问（状态码 200）；未验证购买、区域、版本或下载可用性。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-harmonia-steam",
+      "site": "steam",
+      "siteName": "Steam",
+      "pageUrl": "https://store.steampowered.com/app/421660/",
+      "pageTitle": "Harmonia",
+      "workId": "harmonia",
+      "languages": [
+        "English",
+        "Simplified Chinese"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "versionLabel": null,
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1793041200000,
+      "note": "2026-10-27 通过 HTTP 请求确认该页面可访问（状态码 200）；未验证购买、区域、版本或下载可用性。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-clannad-steam",
+      "site": "steam",
+      "siteName": "Steam",
+      "pageUrl": "https://store.steampowered.com/app/324160/",
+      "pageTitle": "CLANNAD",
+      "workId": "clannad",
+      "languages": [
+        "English",
+        "Simplified Chinese"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "versionLabel": null,
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1793041200000,
+      "note": "2026-10-27 通过 HTTP 请求确认该页面可访问（状态码 200）；未验证购买、区域、版本或下载可用性。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-summer-pockets-steam",
+      "site": "steam",
+      "siteName": "Steam",
+      "pageUrl": "https://store.steampowered.com/app/897220/",
+      "pageTitle": "Summer Pockets",
+      "workId": "summer-pockets",
+      "languages": [
+        "English",
+        "Simplified Chinese"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "versionLabel": null,
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1793041200000,
+      "note": "2026-10-27 通过 HTTP 请求确认该页面可访问（状态码 200）；未验证购买、区域、版本或下载可用性。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-clannad-side-stories-steam",
+      "site": "steam",
+      "siteName": "Steam",
+      "pageUrl": "https://store.steampowered.com/app/420100/",
+      "pageTitle": "CLANNAD Side Stories",
+      "workId": null,
+      "languages": [
+        "English"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "versionLabel": null,
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1793041200000,
+      "note": "2026-10-27 通过 HTTP 请求确认该页面可访问（状态码 200）；页面标题与当前目录作品相似，但没有人工确认归属，因此保持未匹配并只作为候选。未验证购买、区域、版本或下载可用性。",
+      "matchMethod": "none",
+      "matchConfidence": "none",
+      "candidateWorkIds": []
+    }
+  ],
+  "source": {
+    "kind": "remote-static",
+    "path": "ag-store-index-test/main/games.json",
+    "note": "M2 待发布的远程测试索引；与内置目录使用同一 schema。"
+  }
+}

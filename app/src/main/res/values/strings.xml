@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Galgame 商店</string>
+    <string name="tab_home">首页</string>
+    <string name="tab_favorites">收藏</string>
+    <string name="tab_about">关于</string>
+    <string name="demo_notice">本应用当前为 M0 演示版本，全部作品、简介与下载入口均为虚构数据。</string>
+</resources>

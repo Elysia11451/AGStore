@@ -1,0 +1,11 @@
+{
+  "object": "galgame_resource_download",
+  "download_urls": [
+    "https://pan.quark.cn/s/EXAMPLE_QUARK"
+  ],
+  "expired_download_urls": [
+    "https://pan.quark.cn/s/EXAMPLE_QUARK"
+  ],
+  "extraction_code": "TEST2",
+  "archive_password": "test-password"
+}

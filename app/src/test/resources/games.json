@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19T15:21:19+08:00",
+  "isDemoData": false,
+  "disclaimer": "本索引聚焦 Android 直装 APK 资源：只接入开发者或作者明确允许免费分发、且能提供真实 APK 的来源。封面来自官方商店或官方发布页并随 APK 打包；作品名称、版本、发布时间和下载次数按来源原值记录。资源可用状态保持 unknown，只有实际下载校验后才可能改变，不把页面存在当成文件可用的证明。",
+  "games": [
+    {
+      "id": "narcissu",
+      "title": "narcissu",
+      "originalTitle": null,
+      "developer": "Stage-nana / Regista Co.,Ltd.",
+      "releaseYear": 2005,
+      "ageRating": "全年龄（本地标注）",
+      "tagline": "Stage-nana 于 2005 年发行的全年龄视觉小说。",
+      "summary": "本条目的标题、开发者与发行信息已按 VNDB v10 核对。VNDB 记录显示原语言为日语，2005-08-02 发行，开发者包含 Stage-nana 与 Regista Co.,Ltd.。详情页会在联网时从 VNDB 官方 API 补充原名、别名、语言与平台；本应用不抓取或展示 VNDB 的简介、封面、评分与截图。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Android"
+      ],
+      "languages": [
+        "日语",
+        "英语",
+        "简体中文",
+        "繁体中文"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#2F5D8A",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [
+        "ナルキッソス",
+        "ナルキ"
+      ],
+      "vndbId": "v10",
+      "coverAsset": "covers/narcissu.jpg"
+    },
+    {
+      "id": "planetarian",
+      "title": "planetarian ~Chiisana Hoshi no Yume~",
+      "originalTitle": "planetarian ～ちいさなほしのゆめ～",
+      "developer": "Key",
+      "releaseYear": 2004,
+      "ageRating": "全年龄（本地标注）",
+      "tagline": "Key 于 2004 年发行的全年龄视觉小说。",
+      "summary": "本条目的标题、原名、开发者与发行信息已按 VNDB v34 核对。VNDB 记录显示原语言为日语，2004-11-29 发行，开发者为 Key。详情页会在联网时从 VNDB 官方 API 补充别名、语言与平台；本应用不抓取或展示 VNDB 的简介、封面、评分与截图。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Android"
+      ],
+      "languages": [
+        "日语",
+        "英语",
+        "简体中文",
+        "繁体中文"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#3A6EA5",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [
+        "星之夢"
+      ],
+      "vndbId": "v34",
+      "coverAsset": "covers/planetarian.jpg"
+    },
+    {
+      "id": "harmonia",
+      "title": "Harmonia",
+      "originalTitle": "Harmonia -ハルモニア-",
+      "developer": "Key",
+      "releaseYear": 2016,
+      "ageRating": "全年龄（本地标注）",
+      "tagline": "Key 于 2016 年发行的全年龄视觉小说。",
+      "summary": "本条目的标题、原名、开发者与发行信息已按 VNDB v16510 核对。VNDB 记录显示原语言为日语，2016-09-23 发行，开发者为 Key。详情页会在联网时从 VNDB 官方 API 补充别名、语言与平台；本应用不抓取或展示 VNDB 的简介、封面、评分与截图。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "languages": [
+        "日语",
+        "英语",
+        "简体中文"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#7A5C9E",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [],
+      "vndbId": "v16510",
+      "coverAsset": "covers/harmonia.jpg"
+    },
+    {
+      "id": "clannad",
+      "title": "CLANNAD",
+      "originalTitle": null,
+      "developer": "Key",
+      "releaseYear": 2004,
+      "ageRating": "全年龄（本地标注）",
+      "tagline": "Key 于 2004 年发行的全年龄视觉小说。",
+      "summary": "本条目的标题、开发者与发行信息已按 VNDB v4 核对。VNDB 记录显示原语言为日语，2004-04-28 发行，开发者为 Key。详情页会在联网时从 VNDB 官方 API 补充别名、语言与平台；本应用不抓取或展示 VNDB 的简介、封面、评分与截图。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "languages": [
+        "日语",
+        "英语",
+        "简体中文"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#B0672F",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [
+        "クラナド",
+        "团子大家族"
+      ],
+      "vndbId": "v4",
+      "coverAsset": "covers/clannad.jpg"
+    },
+    {
+      "id": "summer-pockets",
+      "title": "Summer Pockets",
+      "originalTitle": null,
+      "developer": "Key",
+      "releaseYear": 2018,
+      "ageRating": "全年龄（本地标注）",
+      "tagline": "Key 于 2018 年发行的全年龄视觉小说。",
+      "summary": "本条目的标题、开发者与发行信息已按 VNDB v20424 核对。VNDB 记录显示原语言为日语，2018-06-29 发行，开发者为 Key。详情页会在联网时从 VNDB 官方 API 补充别名、语言与平台；本应用不抓取或展示 VNDB 的简介、封面、评分与截图。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "languages": [
+        "日语",
+        "英语",
+        "简体中文"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#3A7F7A",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [
+        "サマーポケッツ",
+        "サマポケ",
+        "SumPock",
+        "Samapoke",
+        "夏日口袋",
+        "Summer Pockets(無印)",
+        "SPRB"
+      ],
+      "vndbId": "v20424",
+      "coverAsset": "covers/summer-pockets.jpg"
+    },
+    {
+      "id": "one-manga-day",
+      "title": "One Manga Day",
+      "originalTitle": null,
+      "developer": "DeXP",
+      "releaseYear": 2014,
+      "ageRating": "未标注（来源未提供）",
+      "tagline": "DeXP 的短篇视觉小说，讲述漫画翻译现场的故事。",
+      "summary": "《One Manga Day》是 DeXP 制作的短篇视觉小说，原作以俄语撰写，并提供英语、波兰语版本。仓库 README 说明作品免费、开源，代码与素材按 GPL-3.0 / CC 4.0 逐文件许可发布。Android APK 由作者发布在 GitHub Releases；应用内只接入 APK，不接入 PC 压缩包。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android"
+      ],
+      "languages": [
+        "英语",
+        "俄语",
+        "波兰语"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#D07A3A",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [],
+      "vndbId": null,
+      "coverAsset": "covers/one-manga-day.jpg"
+    },
+    {
+      "id": "shenhai-huixiang",
+      "title": "深海回响 · 手机版",
+      "originalTitle": "深海回响",
+      "developer": "zzu20137670613",
+      "releaseYear": 2026,
+      "ageRating": "未标注（来源未提供）",
+      "tagline": "以 DeepSeek 鲸鱼娘为主角的横屏 Galgame。",
+      "summary": "《深海回响 · 手机版》是开源 Android 横屏 Galgame，代码以 GPL-3.0 发布。对话由玩家自备的 DeepSeek API Key 驱动，需要联网；不是完全离线游戏。Android APK 由仓库作者发布在 GitHub Releases。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "languages": [
+        "简体中文"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#2E6F8E",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [],
+      "vndbId": null,
+      "coverAsset": "covers/shenhai-huixiang.jpg"
+    },
+    {
+      "id": "sen-to-man-ken",
+      "title": "千to万ken",
+      "originalTitle": "千to万ken",
+      "developer": "870255475-del",
+      "releaseYear": 2026,
+      "ageRating": "18+（来源标注）",
+      "tagline": "原创成年 AI 娘恋爱喜剧，Ren’Py Android 预览版。",
+      "summary": "《千to万ken》是作者声明免费非商业分享的原创成年 AI 娘恋爱喜剧，使用 Ren’Py 8.5.3，来源明确标注仅限 18 岁以上。当前 Android 包为制作中的预览版，部分角色线尚未完成。SFW 模式默认隐藏本作；应用只下载 APK，不自动安装。",
+      "genres": [
+        "视觉小说"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "languages": [
+        "简体中文"
+      ],
+      "rating": null,
+      "playtimeHours": null,
+      "accentColor": "#8E5A7A",
+      "isDemo": false,
+      "downloads": [],
+      "aliases": [
+        "SenToManKen"
+      ],
+      "vndbId": null,
+      "coverAsset": "covers/sen-to-man-ken.png"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-narcissu-steam",
+      "site": "steam",
+      "siteName": "Steam",
+      "pageUrl": "https://store.steampowered.com/app/264380/",
+      "pageTitle": "Narcissu 1st & 2nd",
+      "workId": "narcissu",
+      "languages": [
+        "English",
+        "Japanese"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "versionLabel": null,
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1793041200000,
+      "note": "2026-10-27 通过 HTTP 请求确认该页面可访问（状态码 200）；未验证购买、区域、版本或下载可用性。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-planetarian-steam",
+      "site": "steam",
+      "siteName": "Steam",
+      "pageUrl": "https://store.steampowered.com/app/623080/",
+      "pageTitle": "planetarian HD",
+      "workId": "planetarian",
+      "languages": [
+        "Simplified Chinese",
+        "Japanese",
+        "German",
+        "Traditional Chinese",
+        "French",
+        "Spanish",
+        "English"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "versionLabel": null,
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1793041200000,
+      "note": "2026-10-27 通过 HTTP 请求确认该页面可访问（状态码 200）；未验证购买、区域、版本或下载可用性。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-harmonia-steam",
+      "site": "steam",
+      "siteName": "Steam",
+      "pageUrl": "https://store.steampowered.com/app/421660/",
+      "pageTitle": "Harmonia",
+      "workId": "harmonia",
+      "languages": [
+        "English",
+        "Simplified Chinese"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "versionLabel": null,
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1793041200000,
+      "note": "2026-10-27 通过 HTTP 请求确认该页面可访问（状态码 200）；未验证购买、区域、版本或下载可用性。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-clannad-steam",
+      "site": "steam",
+      "siteName": "Steam",
+      "pageUrl": "https://store.steampowered.com/app/324160/",
+      "pageTitle": "CLANNAD",
+      "workId": "clannad",
+      "languages": [
+        "English",
+        "Simplified Chinese"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "versionLabel": null,
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1793041200000,
+      "note": "2026-10-27 通过 HTTP 请求确认该页面可访问（状态码 200）；未验证购买、区域、版本或下载可用性。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-summer-pockets-steam",
+      "site": "steam",
+      "siteName": "Steam",
+      "pageUrl": "https://store.steampowered.com/app/897220/",
+      "pageTitle": "Summer Pockets",
+      "workId": "summer-pockets",
+      "languages": [
+        "English",
+        "Simplified Chinese"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "versionLabel": null,
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1793041200000,
+      "note": "2026-10-27 通过 HTTP 请求确认该页面可访问（状态码 200）；未验证购买、区域、版本或下载可用性。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-clannad-side-stories-steam",
+      "site": "steam",
+      "siteName": "Steam",
+      "pageUrl": "https://store.steampowered.com/app/420100/",
+      "pageTitle": "CLANNAD Side Stories",
+      "workId": null,
+      "languages": [
+        "English"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "versionLabel": null,
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1793041200000,
+      "note": "2026-10-27 通过 HTTP 请求确认该页面可访问（状态码 200）；页面标题与当前目录作品相似，但没有人工确认归属，因此保持未匹配并只作为候选。未验证购买、区域、版本或下载可用性。",
+      "matchMethod": "none",
+      "matchConfidence": "none",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-onemangaday-github",
+      "site": "github",
+      "siteName": "GitHub Releases",
+      "pageUrl": "https://github.com/DeXP/onemangaday/releases/tag/2.0",
+      "pageTitle": "One Manga Day 2.0（Android APK）",
+      "workId": "one-manga-day",
+      "languages": [
+        "英语",
+        "俄语",
+        "波兰语"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "versionLabel": "2.0",
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1797664879609,
+      "note": "2026-10-28 通过 GitHub API 确认 release 2.0 存在，并用 Range 请求读取 APK 开头 1024 字节；未安装、未完整下载。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-shenhai-huixiang-github",
+      "site": "github",
+      "siteName": "GitHub Releases",
+      "pageUrl": "https://github.com/zzu20137670613/ds-galgame-mobile/releases/tag/v1.4.3",
+      "pageTitle": "深海回响 手机版 v1.4.3（Android APK）",
+      "workId": "shenhai-huixiang",
+      "languages": [
+        "简体中文"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "versionLabel": "v1.4.3",
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1797664879609,
+      "note": "2026-10-28 通过 GitHub API 确认 release 与 APK 资产存在；官方资产 digest 为 sha256:0b97c042…；未安装、未完整下载。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    },
+    {
+      "id": "src-sen-to-man-ken-github",
+      "site": "github",
+      "siteName": "GitHub Releases",
+      "pageUrl": "https://github.com/870255475-del/sen-to-man-ken/releases/tag/v0.21.1-android-preview.1",
+      "pageTitle": "千to万ken v0.21.1 Android 预览版（18+）",
+      "workId": "sen-to-man-ken",
+      "languages": [
+        "简体中文"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "versionLabel": "v0.21.1-android-preview.1",
+      "availability": "unknown",
+      "verificationBasis": "http_only",
+      "checkedAtMillis": 1797664879609,
+      "note": "2026-10-28 通过 GitHub API 确认预发布 Release 与 APK 资产存在；来源标注仅限 18 岁以上、制作中预览版；未安装、未完整下载。",
+      "matchMethod": "manual",
+      "matchConfidence": "confirmed",
+      "candidateWorkIds": []
+    }
+  ],
+  "source": {
+    "kind": "bundled-asset",
+    "path": "assets/games.json",
+    "note": "R5 Android 直装 APK 目录；作品资料与官方封面随 APK 打包，资源由 GitHub Releases Provider 按需读取。"
+  }
+}

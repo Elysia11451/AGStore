@@ -1,0 +1,9 @@
+{
+  "object": "galgame_resource_download",
+  "download_urls": [
+    "https://pan.baidu.com/s/EXAMPLE_BAIDU"
+  ],
+  "expired_download_urls": [],
+  "extraction_code": "TEST1",
+  "archive_password": "test-password"
+}

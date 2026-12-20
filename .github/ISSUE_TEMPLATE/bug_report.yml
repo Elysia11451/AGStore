@@ -1,0 +1,59 @@
+name: 缺陷报告
+description: 报告可复现的应用问题
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先搜索已有 Issue。安全问题请按 SECURITY.md 私下报告，不要公开提交。
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: 问题描述
+      description: 发生了什么，期望是什么？
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开……
+        2. 搜索……
+        3. 点击……
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: 应用版本
+      placeholder: 1.1.0 / versionCode 16
+    validations:
+      required: true
+
+  - type: input
+    id: android_device
+    attributes:
+      label: Android 版本与设备
+      placeholder: Android 15 / Pixel 8
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志或截图
+      description: 请先脱敏；不要包含真实账号、分享链接、提取码、密码或个人信息。
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 这不是安全漏洞；安全问题我会按 SECURITY.md 私下报告。
+          required: true
+        - label: 内容已脱敏，不含真实资源链接、提取码、密码或个人信息。
+          required: true

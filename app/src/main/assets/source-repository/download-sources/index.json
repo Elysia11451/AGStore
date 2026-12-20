@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "repository": "AG Store 内置规则仓库",
+  "category": "download",
+  "updatedAt": "2026-12-20",
+  "rules": [
+    {
+      "id": "kun",
+      "name": "鲲 Galgame",
+      "version": 2,
+      "file": "kun.json",
+      "sha256": "39584de01fbf7b7160e2caadd886340a05ea78f815e0649833ecb1554f37bcf4",
+      "capabilities": [
+        "download"
+      ],
+      "sourceKind": "resource_site",
+      "minAppVersionCode": 14,
+      "note": "公开 API 搜索作品、读取资源帖并匿名换取网盘分享链接与提取码；网盘入口交给云析，直链仅接受确认的 APK 文件。"
+    },
+    {
+      "id": "letmoe",
+      "name": "LetMoe 公开接口",
+      "version": 2,
+      "file": "letmoe.json",
+      "sha256": "d137626231b069137aa45e2fc9f2021c83fbf35a83869df259556a4c8a34d422",
+      "capabilities": [
+        "download"
+      ],
+      "sourceKind": "resource_site",
+      "minAppVersionCode": 14,
+      "note": "公开 JSON：搜索、作品资源、reveal 接口均可匿名读取。网盘入口交给云析；直链仅在 URL 确认为 .apk 时进入下载器。"
+    },
+    {
+      "id": "searchgal",
+      "name": "SearchGal 聚合资源",
+      "version": 1,
+      "file": "searchgal.json",
+      "sha256": "8e1c116df833af36285f67a26625da09a07996bae1606ee38a7381ea2fcd2f4e",
+      "capabilities": [
+        "download"
+      ],
+      "sourceKind": "resource_site",
+      "minAppVersionCode": 16,
+      "note": "一次请求聚合多个 Galgame 资源站；主实例失败时可回退备用实例。"
+    }
+  ],
+  "note": "1.1.0 内置下载规则：移除 GitHub 泛搜索与同人作品规则，保留鲲、LetMoe 与 SearchGal 等可核验来源。"
+}

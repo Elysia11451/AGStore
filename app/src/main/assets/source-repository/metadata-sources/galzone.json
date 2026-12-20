@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-10-30",
+  "note": "内置规则包：Gal 领域 Android 列表",
+  "rules": [
+    {
+      "id": "galzone",
+      "name": "Gal 领域 Android 列表",
+      "version": 2,
+      "enabled": true,
+      "type": "public_html",
+      "sourceUrl": "https://galgame.zone",
+      "searchUrlTemplate": "https://galgame.zone/games?keyword={query}",
+      "selectors": {
+        "result": "a.group",
+        "title": "img@alt",
+        "url": "@href",
+        "cover": "img@src"
+      },
+      "access": "source_page",
+      "timeoutMillis": 15000,
+      "cacheTtlSeconds": 1800,
+      "maxResults": 8,
+      "capabilities": [
+        "metadata"
+      ],
+      "multiWork": true,
+      "verification": "unverified",
+      "verificationNote": "只有作品资料/来源页，未发现公开 APK 直链或网盘分享；不计入下载来源。",
+      "note": "公开 HTML 目录；只作为作品资料/来源页。"
+    }
+  ]
+}

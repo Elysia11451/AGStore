@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞报告
+    url: https://github.com/Elysia11451/AGStore/security/advisories/new
+    about: 请勿在公开 Issue 中提交安全问题
+  - name: 架构与贡献说明
+    url: https://github.com/Elysia11451/AGStore/blob/main/docs/ARCHITECTURE.md
+    about: 先阅读架构说明、贡献指南和行为准则
