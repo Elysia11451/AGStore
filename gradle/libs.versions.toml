@@ -1,6 +1,6 @@
 # 版本目录：所有版本号集中此处，并已对照官方仓库元数据核对。
 [versions]
-agp = "9.2.1"
+agp = "9.5.3"
 kotlin = "2.5.0"
 coreKtx = "1.17.0"
 activityCompose = "1.10.1"
